@@ -5,7 +5,7 @@
 物種：High Elf  
 性別：Female  
 背景：Scribe  
-職業：Rogue 1  
+職業：Rogue 2  
 宗教：Corellon Larethian  
 陣營：Chaotic Good  
 點數：  
@@ -34,6 +34,7 @@
 | Date       | Mission                              | Title                     |
 | ---------- | ------------------------------------ | ------------------------- |
 | 2026-11-22 | [R0048TY](../missions/TY/R0048TY.md) | 花無十日紅                  |
+| 2026-12-13 | [R0050TY](../missions/TY/R0050TY.md) | 直面恐懼的來源              |
 
 ---
 
