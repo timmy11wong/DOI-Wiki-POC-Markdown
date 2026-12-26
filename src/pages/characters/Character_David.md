@@ -39,6 +39,7 @@
 | 2025-10-05 | [R0011TY](../missions/TY/R0011TY.md) | 地盤     |
 | 2025-12-27 | [R0017TY](../missions/TY/R0017TY.md) | 交涉     |
 | 2026-06-14 | [R0031GS](../missions/GS/R0031GS.md) | 紫氣東來 |
+| 2026-12-27 | [R0051GS](../missions/GS/R0051GS.md) | 暗流湧動 |
 
 ---
 

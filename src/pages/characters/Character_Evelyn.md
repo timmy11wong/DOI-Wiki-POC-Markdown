@@ -43,6 +43,7 @@
 | 2026-07-01 | [R0033HM](../missions/HM/R0033HM.md) | 薯即是薯 |
 | 2026-08-23 | [R0040HM](../missions/HM/R0040HM.md) | 薯兄薯弟 |
 | 2026-11-14 | [R0047HM](../missions/HM/R0047HM.md) | 光之天下 |
+| 2026-12-26 | [R0051HM](../missions/HM/R0051HM.md) | 天下為公 |
 
 ---
 

@@ -25,6 +25,7 @@
 - [R0040HM - 薯兄薯弟](./HM/R0040HM.md)
 - [R0045HM - 殊歸去兮](./HM/R0045HM.md)
 - [R0047HM - 光之天下](./HM/R0047HM.md)
+- [R0051HM - 天下為公](./HM/R0051HM.md)
 
 ## Henry Missions List
 
@@ -67,6 +68,7 @@
 
 - [R0031GS - 紫氣東來](./GS/R0031GS.md)
 - [R0045GS - 請君入夢](./GS/R0045GS.md)
+- [R0051GS - 暗流湧動](./GS/R0051GS.md)
 
 ## Tim Yu Mission List
 

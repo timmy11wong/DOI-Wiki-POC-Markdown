@@ -5,7 +5,7 @@
 物種：Wood Elf  
 性別：Female  
 背景：Scribe  
-職業：Wizard 3 (Bladesinger)  
+職業：Wizard 4 (Bladesinger)  
 宗教：Corellon Larethian  
 陣營：Chaotic Good  
 點數：  
