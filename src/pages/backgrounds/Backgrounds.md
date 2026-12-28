@@ -10,6 +10,10 @@
 
 - [廸韋格里斯](location/Verdigris.md)  
 
+## 卡利伯努斯領地區  
+
+- [卡利伯努斯領](location/SwordPiercingDussaCity.md)
+
 ## 世界地圖  
 
 ![World Map](../../assets/images/map/Variantrules_trim.jpg)
