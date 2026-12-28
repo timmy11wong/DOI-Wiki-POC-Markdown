@@ -1,6 +1,6 @@
 # 卡利伯努斯領  
 
-卡利伯努斯領是個"7"字型的領地，右上角為主城索披杜沙城(Sword Piercing Dussa City)，兩條主路分別通往西方端點的萬城(Man City)和南方端點的素特伯里城(Tetbury City)，其他小村則散落在兩條主路之上。
+卡利伯努斯領是個"7"字型的領地，右上角為主城索披杜沙城(Sword Piercing Dussa City)，兩條主路分別通往西方端點的萬城(Man City)和南方端點的泰特伯里城(Tetbury City)，其他小村則散落在兩條主路之上。
 
 ![卡利伯努斯領](../../../assets/images/map/SwordPiercingDussaCity.jpg)
 
