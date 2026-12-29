@@ -12,7 +12,7 @@
 
 ## 卡利伯努斯領地區  
 
-- [卡利伯努斯領](location/SwordPiercingDussaCity.md)
+- [卡利伯努斯領](location/Calibernus.md)
 
 ## 世界地圖  
 
